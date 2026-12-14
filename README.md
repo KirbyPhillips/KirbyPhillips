@@ -36,9 +36,7 @@ I help e-commerce and subscription-based businesses reduce churn and increase re
 
 I'm available for freelance projects involving predictive modelling, customer analytics and business forecasting.
 
-**Ready to explore how I can help your business?**
-
-[📞 Book a Free Introduction Call](https://calendly.com/kirby-primepeakinsights/introduction-call)
+[Book a Free Introduction Call](https://calendly.com/kirby-primepeakinsights/introduction-call) and let's explore how I can help your business.
 
 ## 📬 Let's Connect
 
