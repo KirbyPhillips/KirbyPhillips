@@ -11,10 +11,15 @@
 -->
 
 
-<h1 align="center">Kirby Phillips</h1>
-<h3 align="center">
-  Machine Learning Data Scientist
-</h3>
+
+<p align="center">
+  <strong><big>Kirby Phillips</big></strong>
+</p>
+
+<h3 align="center">Machine Learning Data Scientist</h3>
+
+<hr>
+
 
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist
