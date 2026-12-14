@@ -40,7 +40,7 @@ I'm available for freelance projects involving predictive modelling, customer an
 
 ## 🌐 Find Me Online
 
-- **LinkedIn:** [Kirby Phillips](https://www.linkedin.com/in/kirbyphillips)
+- **LinkedIn:** [Kirby Phillips, MSc](https://www.linkedin.com/in/kirbyphillips)
 - **GitHub:** [KirbyPhillips](https://github.com/KirbyPhillips)
 
 
