@@ -1,15 +1,18 @@
 
-
 <div id="toc" align="center">
   <ul style="list-style: none;">
     <summary>
-      <h1 align="center">Kirby Phillips</h1>
-      <h3 align="center">Machine Learning Data Scientist</h3>
+      <h1 align="center">
+        Kirby Phillips
+        <br>
+        <sub>Machine Learning Data Scientist</sub>
+      </h1>
     </summary>
   </ul>
 </div>
 
 <hr>
+
 
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist
