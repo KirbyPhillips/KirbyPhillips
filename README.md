@@ -4,7 +4,7 @@
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising in Predictive Modelling and Customer Analytics by helping e-commerce and subscription based businesses reduce churn and increase revenue.
 
-I do this by 
+I do this by building end-to-end machine learning model solutions 
 
 Freelance Machine Learning Data Scientist | Helping e-commerce & subscription based businesses reduce churn & increase revenue | Customer Analytics
 
