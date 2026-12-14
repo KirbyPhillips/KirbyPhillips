@@ -13,7 +13,16 @@ My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising i
 
 ---
 
+## 📊 Featured Projects
 
+### 🍽️ Restaurant Revenue Forecasting
+*End-to-End Machine Learning | Regression & Predictive Modelling*
+
+- **Architecture:** Developed an end-to-end revenue forecasting pipeline, from exploratory data analysis and feature engineering to model training, evaluation and deployment.
+- **Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Joblib, Streamlit.
+- **Highlights:** Trained and compared Linear Regression and Random Forest models, selected the best-performing model, and deployed an interactive revenue forecasting application using Streamlit.
+
+[Repository](https://github.com/KirbyPhillips/doner_revenue_forecasting_project) | [Live Application](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
 
 <!--
 Freelance Machine Learning Data Scientist | Helping e-commerce & subscription based businesses reduce churn & increase revenue | Customer Analytics
