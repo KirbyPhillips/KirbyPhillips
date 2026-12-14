@@ -13,8 +13,6 @@
 
 <h1 align="center">Kirby Phillips</h1>
 
-
-
 <h3 align="center">
   Machine Learning Data Scientist
 </h3>
