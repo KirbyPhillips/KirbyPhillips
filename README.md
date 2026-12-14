@@ -2,7 +2,9 @@
 # Kirby Phillips 
 #### Machine Learning Data Scientist
 
-My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising in Customer Analytics by helping e-commerce and subscription based businesses reduce churn and increase revenue.
+My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising in Predictive Modelling and Customer Analytics by helping e-commerce and subscription based businesses reduce churn and increase revenue.
+
+I do this by 
 
 Freelance Machine Learning Data Scientist | Helping e-commerce & subscription based businesses reduce churn & increase revenue | Customer Analytics
 
