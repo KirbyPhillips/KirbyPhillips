@@ -24,6 +24,13 @@ My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising i
 
 [Repository](https://github.com/KirbyPhillips/doner_revenue_forecasting_project) | [Live Application](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
 
+## 💼 Services
+I help e-commerce and subscription-based businesses reduce churn and increase revenue by identifying at-risk customers and developing predictive models by providing the following services:
+
+- **Revenue Forecasting:** Develop predictive models to forecast business performance and support data-driven planning.
+- **Customer Churn Prediction:** Identify customers at risk of leaving and uncover factors associated with churn.
+- **Customer Segmentation:** Analyse customer behaviour and identify meaningful groups to support targeted marketing and retention strategies.
+- **Predictive Modelling:** Build and evaluate machine learning models to address business challenges and uncover actionable insights.
 
 <!--
 Freelance Machine Learning Data Scientist | Helping e-commerce & subscription based businesses reduce churn & increase revenue | Customer Analytics
