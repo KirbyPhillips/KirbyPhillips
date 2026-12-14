@@ -38,11 +38,10 @@ I'm available for freelance projects involving predictive modelling, customer an
 
 [Book a Free Introduction Call](https://calendly.com/kirby-primepeakinsights/introduction-call) and let's explore how I can help your business.
 
-## 📬 Let's Connect
+## 🌐 Find Me Online
 
 - **LinkedIn:** [Kirby Phillips](https://www.linkedin.com/in/kirbyphillips)
-- **Email:** [kphillips.za@gmail.com](mailto:kphillips.za@gmail.com)
-- **Portfolio:** [GitHub](https://github.com/KirbyPhillips)
+- **GitHub:** [KirbyPhillips](https://github.com/KirbyPhillips)
 
 
 
