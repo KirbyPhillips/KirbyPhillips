@@ -13,7 +13,6 @@ My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising i
 
 ---
 
-
 ## 📊 Featured Projects
 
 ### 🍽️ Restaurant Revenue Forecasting
