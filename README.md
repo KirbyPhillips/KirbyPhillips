@@ -11,8 +11,6 @@ My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising i
 - **Model Development:** Model Training, Evaluation, Validation, Performance Comparison
 - **Application Development:** Python, Pandas, Scikit-learn, Streamlit
 
----
-
 ## 📊 Featured Projects
 
 ### 🍽️ Restaurant Revenue Forecasting
