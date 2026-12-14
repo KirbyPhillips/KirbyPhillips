@@ -10,9 +10,15 @@
 
 -->
 
-  # Kirby Phillips
 
-  ### Machine Learning Data Scientist
+<h1 align="center">Kirby Phillips</h1>
+
+<hr>
+
+<h3 align="center">
+  Machine Learning Data Scientist
+</h3>
+
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist
 
