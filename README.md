@@ -1,5 +1,6 @@
 
-# Kirby Phillips | Machine Learning Data Scientist
+# Kirby Phillips 
+### Machine Learning Data Scientist
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist
 
