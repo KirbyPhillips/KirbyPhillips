@@ -10,6 +10,7 @@
 
 -->
 
+
 <p align="center">
   <img src="./name.svg" alt="Kirby Phillips" width="800">
 </p>
@@ -19,6 +20,7 @@
 </h3>
 
 <hr>
+
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist
 
