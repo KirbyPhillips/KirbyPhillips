@@ -32,6 +32,22 @@ I help e-commerce and subscription-based businesses reduce churn and increase re
 - **Customer Segmentation:** Analyse customer behaviour and identify meaningful groups to support targeted marketing and retention strategies.
 - **Predictive Modelling:** Build and evaluate machine learning models to address business challenges and uncover actionable insights.
 
+## 🤝 Work With Me
+
+I'm available for freelance projects involving predictive modelling, customer analytics and business forecasting.
+
+**Ready to explore how I can help your business?**
+
+[📞 Book a Free Introduction Call](https://calendly.com/kirby-primepeakinsights/introduction-call)
+
+## 📬 Let's Connect
+
+- **LinkedIn:** [Kirby Phillips](https://www.linkedin.com/in/kirbyphillips)
+- **Email:** [kphillips.za@gmail.com](mailto:kphillips.za@gmail.com)
+- **Portfolio:** [GitHub](https://github.com/KirbyPhillips)
+
+
+
 <!--
 Freelance Machine Learning Data Scientist | Helping e-commerce & subscription based businesses reduce churn & increase revenue | Customer Analytics
 
