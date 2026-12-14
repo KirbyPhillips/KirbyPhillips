@@ -1,4 +1,3 @@
-
 <div id="toc" align="center">
   <ul style="list-style: none;">
     <summary>
@@ -12,8 +11,6 @@
 </div>
 
 <hr>
-
-
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist
 
