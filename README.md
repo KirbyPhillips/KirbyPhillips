@@ -1,26 +1,15 @@
-<!--
 
-  GitHub Profile README template
+<div id="toc" align="center">
+  <ul style="list-style: none;">
+    <summary>
+      <h1 align="center">Kirby Phillips</h1>
+    </summary>
+  </ul>
+</div>
 
-  Replace every <PLACEHOLDER> below with your own details.
-
-  This file must live in a repo named exactly the same as your GitHub username
-
-  (e.g. github.com/yourname/yourname), and that repo must be public.
-
--->
-
-
-<p align="center">
-  <img src="./name.svg" alt="Kirby Phillips" width="800">
-</p>
-
-<h3 align="center">
-  Machine Learning Data Scientist
-</h3>
+<h3 align="center">Machine Learning Data Scientist</h3>
 
 <hr>
-
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist
 
