@@ -1,10 +1,10 @@
 
 # Kirby Phillips 
-#### Machine Learning Data Scientist
+## Machine Learning Data Scientist
 
 My name is Kirby, I'm a freelance Machine Learning Data Scientist specialising in Predictive Modelling and Customer Analytics by helping e-commerce and subscription based businesses reduce churn and increase revenue. I do this by developing predictive models, forecasting business performance and building interactive applications that turn data into practical business solutions.
 
-## Technical Expertise
+### 🛠️ Technical Expertise
 
 - **Machine Learning:** Linear Regression, Random Forest, Predictive Modelling
 - **Data Analysis:** Exploratory Data Analysis (EDA), Data Cleaning, Feature Engineering
