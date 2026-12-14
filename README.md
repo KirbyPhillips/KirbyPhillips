@@ -4,7 +4,7 @@
       <h1 align="center">
         Kirby Phillips
         <br>
-        <sub>Machine Learning Data Scientist</sub>
+        <sub><small>Machine Learning Data Scientist</small></sub>
       </h1>
     </summary>
   </ul>
