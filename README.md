@@ -11,6 +11,17 @@
 -->
 
 
+<p align="center">
+  <img src="./name.svg" alt="Kirby Phillips" width="800">
+</p>
+
+<h3 align="center">
+  Machine Learning Data Scientist
+</h3>
+
+<hr>
+
+
 <h1 align="center" style="border-bottom: none;">Kirby Phillips</h1>
 
 <h3 align="center">Machine Learning Data Scientist</h3>
